@@ -1,0 +1,9 @@
+google-adk
+transformers
+datasets
+sentence-transformers
+geopy
+geopandas
+pandas
+numpy
+scikit-learn
